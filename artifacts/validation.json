@@ -1,0 +1,352 @@
+{
+ "A_reconstruction": {
+  "cluster_sizes": {
+   "0": 2051,
+   "1": 4764,
+   "2": 3379
+  },
+  "cluster_ranges": {
+   "0": [
+    904,
+    915
+   ],
+   "1": [
+    1269,
+    1277
+   ],
+   "2": [
+    1634,
+    1642
+   ]
+  },
+  "cluster_width_days": {
+   "0": 11,
+   "1": 8,
+   "2": 8
+  },
+  "cluster_independence": {
+   "Ship Mode": {
+    "chi2": 20.92716586712725,
+    "p": 0.0018907177741214491
+   },
+   "Region": {
+    "chi2": 12.75457034274882,
+    "p": 0.04710323636725729
+   },
+   "factory": {
+    "chi2": 13.312709966514262,
+    "p": 0.1015336135398256
+   },
+   "Division": {
+    "chi2": 8.581385658400084,
+    "p": 0.07245833135328106
+   },
+   "order_year": {
+    "chi2": 5326.101565730095,
+    "p": 0.0
+   }
+  },
+  "same_dist_across_clusters": {
+   "First Class": {
+    "p": 3.279492242402304e-08,
+    "mean_by_cluster": [
+     2.314,
+     2.193,
+     2.085
+    ]
+   },
+   "Same Day": {
+    "p": 0.04927588525755443,
+    "mean_by_cluster": [
+     0.033,
+     0.034,
+     0.053
+    ]
+   },
+   "Second Class": {
+    "p": 2.032604227045922e-08,
+    "mean_by_cluster": [
+     3.289,
+     3.269,
+     3.158
+    ]
+   },
+   "Standard Class": {
+    "p": 1.414380801980956e-23,
+    "mean_by_cluster": [
+     4.994,
+     5.036,
+     4.943
+    ]
+   }
+  },
+  "same_day_zero_share": 0.9488117001828154,
+  "same_day_zero_share_by_cluster": {
+   "0": 0.967391304347826,
+   "1": 0.9662921348314607,
+   "2": 0.9148936170212766
+  },
+  "range_by_mode": {
+   "First Class": [
+    0,
+    5
+   ],
+   "Same Day": [
+    -1,
+    1
+   ],
+   "Second Class": [
+    1,
+    6
+   ],
+   "Standard Class": [
+    2,
+    11
+   ]
+  },
+  "mean_by_mode": {
+   "First Class": 2.18,
+   "Same Day": 0.04,
+   "Second Class": 3.24,
+   "Standard Class": 5.0
+  },
+  "ordering_monotone": true,
+  "alternatives": {
+   "anchor_on_SameDay_median": {
+    "exact_agree": 1.0,
+    "mean_abs_diff": 0.0,
+    "mode_R2": 0.6647923377166249,
+    "mean": 3.960859329017069
+   },
+   "floor_plus_1": {
+    "exact_agree": 0.0,
+    "mean_abs_diff": 1.0,
+    "mode_R2": 0.6647923377166249,
+    "mean": 2.960859329017069
+   },
+   "floor_minus_1": {
+    "exact_agree": 0.0,
+    "mean_abs_diff": 1.0,
+    "mode_R2": 0.6647923377166249,
+    "mean": 4.960859329017069
+   },
+   "calendar_mod_365.25": {
+    "exact_agree": 0.5527761428291151,
+    "mean_abs_diff": 0.4472238571708848,
+    "mode_R2": 0.6338866782284287,
+    "mean": 4.4080831861879535
+   },
+   "used": {
+    "exact_agree": 1.0,
+    "mean_abs_diff": 0.0,
+    "mode_R2": 0.6647923377166249,
+    "mean": 3.960859329017069
+   }
+  }
+ },
+ "B_identification": {
+  "product_dummies": 15,
+  "factory_dummies": 5,
+  "rank_of_product_plus_factory_dummies": 15,
+  "columns": 20,
+  "factory_exactly_determined_by_product": true,
+  "distance_variance_share_between_products": 0.01725656320797153,
+  "distance_sd_within_product_miles": 657.6342562117104,
+  "fe_slope_days_per_1000mi": {
+   "est": 0.00861594371451206,
+   "se": 0.01587781475179928,
+   "ci95": [
+    -0.022504573199014527,
+    0.03973646062803865
+   ],
+   "n": 10188
+  },
+  "fe_slope_with_shift_cluster_fe": {
+   "est": 0.009855753635686809,
+   "ci95": [
+    -0.021239860035859405,
+    0.04095136730723302
+   ]
+  },
+  "fe_slope_by_mode": {
+   "First Class": {
+    "est": 0.03224660037475886,
+    "ci95": [
+     -0.029411819120919572,
+     0.0939050198704373
+    ],
+    "n": 1548
+   },
+   "Same Day": {
+    "est": 0.013764553221555703,
+    "ci95": [
+     -0.017882239291206158,
+     0.045411345734317564
+    ],
+    "n": 544
+   },
+   "Second Class": {
+    "est": 0.02260040534999152,
+    "ci95": [
+     -0.06115124907292458,
+     0.10635205977290763
+    ],
+    "n": 1978
+   },
+   "Standard Class": {
+    "est": -0.006777178365269596,
+    "ci95": [
+     -0.04839040360229374,
+     0.03483604687175455
+    ],
+    "n": 6118
+   }
+  },
+  "assumed_transit_penalty": 0.8,
+  "assumption_inside_ci": false,
+  "assumption_z_from_estimate": 49.84212680751979,
+  "min_detectable_effect_80pct_power": 0.04445788130503798,
+  "falsification_distance_to_each_factory": {
+   "Lot's O' Nuts": {
+    "est": 0.11000198326539823,
+    "ci95": [
+     0.033693813412702237,
+     0.18631015311809423
+    ]
+   },
+   "Wicked Choccy's": {
+    "est": -0.17693013521576464,
+    "ci95": [
+     -0.2805374496262724,
+     -0.07332282080525689
+    ]
+   },
+   "Sugar Shack": {
+    "est": -0.05800910492842692,
+    "ci95": [
+     -0.15362981649302906,
+     0.037611606636175236
+    ]
+   },
+   "Secret Factory": {
+    "est": -0.11263778274296439,
+    "ci95": [
+     -0.19923798394229392,
+     -0.026037581543634863
+    ]
+   },
+   "The Other Factory": {
+    "est": -0.08964899396285109,
+    "ci95": [
+     -0.18783143955143927,
+     0.008533451625737098
+    ]
+   }
+  },
+  "lowest_support_pairs": [
+   {
+    "product": "Everlasting Gobstopper",
+    "factory": "Lot's O' Nuts",
+    "inside": 0.0,
+    "n": 3
+   },
+   {
+    "product": "Everlasting Gobstopper",
+    "factory": "Wicked Choccy's",
+    "inside": 0.0,
+    "n": 3
+   },
+   {
+    "product": "Everlasting Gobstopper",
+    "factory": "Sugar Shack",
+    "inside": 0.0,
+    "n": 3
+   },
+   {
+    "product": "Fun Dip",
+    "factory": "Lot's O' Nuts",
+    "inside": 0.0,
+    "n": 3
+   },
+   {
+    "product": "Hair Toffee",
+    "factory": "Lot's O' Nuts",
+    "inside": 0.0,
+    "n": 4
+   }
+  ],
+  "counterfactual_distance_within_observed_range": {
+   "mean_share": 0.9735718492343934,
+   "min_share": 0.0
+  },
+  "product_effect_on_modeadjusted_lead": {
+   "F": 0.9445180219327574,
+   "p": 0.5090867438438726
+  },
+  "factory_effect_on_modeadjusted_lead": {
+   "F": 1.2693949653364767,
+   "p": 0.279506438388437
+  }
+ },
+ "C_time_split": {
+  "train_rows": 7641,
+  "test_rows": 2547,
+  "train_period": [
+   "2024-01-02",
+   "2025-09-16"
+  ],
+  "test_period": [
+   "2025-09-16",
+   "2025-12-31"
+  ],
+  "train_shift_cluster_share": {
+   "0": 0.268,
+   "1": 0.481,
+   "2": 0.251
+  },
+  "test_shift_cluster_share": {
+   "1": 0.427,
+   "2": 0.573
+  },
+  "results": [
+   {
+    "Model": "Ship-mode average (naive)",
+    "RMSE": 0.9856323683953444,
+    "MAE": 0.8019910034273573,
+    "R2": 0.6958441253286932
+   },
+   {
+    "Model": "Linear Regression",
+    "RMSE": 0.9888821401943534,
+    "MAE": 0.8065886204991629,
+    "R2": 0.6938351273988433
+   },
+   {
+    "Model": "Random Forest",
+    "RMSE": 1.0318752999584806,
+    "MAE": 0.8423432540652708,
+    "R2": 0.6666344421271456
+   },
+   {
+    "Model": "Gradient Boosting",
+    "RMSE": 0.9912160241471443,
+    "MAE": 0.8136908069197096,
+    "R2": 0.692388248198618
+   }
+  ],
+  "fe_slope_test_period": {
+   "est": 0.0432637508754997,
+   "ci95": [
+    -0.017303821338377004,
+    0.1038313230893764
+   ]
+  },
+  "fe_slope_train_period": {
+   "est": -0.0051512865955282965,
+   "ci95": [
+    -0.04143596255630275,
+    0.03113338936524615
+   ]
+  }
+ }
+}

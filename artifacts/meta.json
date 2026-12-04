@@ -1,0 +1,109 @@
+{
+  "log": {
+    "raw_rows": 10194,
+    "date_shift_bases": [
+      904.0,
+      1269.0,
+      1635.0
+    ],
+    "dropped_lead_outliers": 5,
+    "dropped_value_outliers": 1,
+    "clean_rows": 10188
+  },
+  "chosen": "Linear Regression",
+  "sd_mode": {
+    "First Class": 0.7907240116825768,
+    "Same Day": 0.21317265323711632,
+    "Second Class": 1.212434155378063,
+    "Standard Class": 1.0411888026599476
+  },
+  "p90_mode": {
+    "First Class": 3.0,
+    "Same Day": 0.0,
+    "Second Class": 5.0,
+    "Standard Class": 7.0
+  },
+  "cluster": {
+    "k": 3,
+    "silhouette": 0.3355222809981991,
+    "state_F": 5.317760030787055,
+    "state_p": 1.061795935250161e-30,
+    "factory_F": 1.2693949653364767,
+    "factory_p": 0.279506438388437,
+    "dist_spearman": 0.0008163179906787134,
+    "dist_p": 0.9343401910164056
+  },
+  "eda": {
+    "total_sales": 141419.7,
+    "total_profit": 93240.47,
+    "orders": 8544,
+    "rows": 10188,
+    "customers": 5041,
+    "mean_lead": 3.9609344326658813,
+    "lead_by_mode": {
+      "First Class": 2.18,
+      "Same Day": 0.05,
+      "Second Class": 3.24,
+      "Standard Class": 5.0
+    },
+    "lead_by_region": {
+      "Atlantic": 3.911,
+      "Gulf": 3.978,
+      "Interior": 4.047,
+      "Pacific": 3.937
+    },
+    "lead_by_factory": {
+      "Lot's O' Nuts": 3.932,
+      "Secret Factory": 3.704,
+      "Sugar Shack": 4.303,
+      "The Other Factory": 3.72,
+      "Wicked Choccy's": 4.017
+    },
+    "corr_lead_distance": 0.002247259454682444,
+    "mode_share": {
+      "Standard Class": 0.6005,
+      "Second Class": 0.1941,
+      "First Class": 0.1519,
+      "Same Day": 0.0534
+    }
+  },
+  "factories": {
+    "Lot's O' Nuts": [
+      32.881893,
+      -111.768036
+    ],
+    "Wicked Choccy's": [
+      32.076176,
+      -81.088371
+    ],
+    "Sugar Shack": [
+      48.11914,
+      -96.18115
+    ],
+    "Secret Factory": [
+      41.446333,
+      -90.565487
+    ],
+    "The Other Factory": [
+      35.1175,
+      -89.971107
+    ]
+  },
+  "current_map": {
+    "Wonka Bar - Nutty Crunch Surprise": "Lot's O' Nuts",
+    "Wonka Bar - Fudge Mallows": "Lot's O' Nuts",
+    "Wonka Bar -Scrumdiddlyumptious": "Lot's O' Nuts",
+    "Wonka Bar - Milk Chocolate": "Wicked Choccy's",
+    "Wonka Bar - Triple Dazzle Caramel": "Wicked Choccy's",
+    "Laffy Taffy": "Sugar Shack",
+    "SweeTARTS": "Sugar Shack",
+    "Nerds": "Sugar Shack",
+    "Fun Dip": "Sugar Shack",
+    "Fizzy Lifting Drinks": "Sugar Shack",
+    "Everlasting Gobstopper": "Secret Factory",
+    "Hair Toffee": "The Other Factory",
+    "Lickable Wallpaper": "Secret Factory",
+    "Wonka Gum": "Secret Factory",
+    "Kazookles": "The Other Factory"
+  }
+}
